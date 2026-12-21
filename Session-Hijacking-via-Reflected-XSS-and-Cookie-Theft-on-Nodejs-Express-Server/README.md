@@ -1,6 +1,6 @@
 # Session Hijacking via Reflected XSS and Cookie Theft on Node.js Express Server
 
-**Affected Application:** Cookie-Session web application All versions using cookie-session with `httpOnly: false`
+**Affected Application:** Cookie-Session web application All
 **Severity:** High
 **Author:** @AdminGhost
 **License:** Educational Use Only
