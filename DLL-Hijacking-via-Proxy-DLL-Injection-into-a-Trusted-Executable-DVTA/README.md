@@ -1,7 +1,7 @@
 # DLL Hijacking via Proxy DLL Injection into a Trusted Executable (DVTA)
 
 **Affected Application:** Windows All
-**Severity:** High
+**Severity:** Medium
 **Author:** @AdminGhost
 **License:** Educational Use Only
 
@@ -108,10 +108,10 @@ Application crashes if function forwarding is misconfigured; DLL is not loaded i
 
 ## Screenshot Evidence
 ### ProcessMonitor Filters
-![ProcessMonitor Filters](./screenshots/image_2026-12-21_213054296.png)
+![ProcessMonitor Filters](https://raw.githubusercontent.com/DC-Arsenal/Arsenal-Payloads/main/DLL-Hijacking-via-Proxy-DLL-Injection-into-a-Trusted-Executable-DVTA/screenshots/image_2026-12-21_213054296.png)
 
 ### Successfull RCE
-![Successfull RCE](./screenshots/image_2026-12-21_213141679.png)
+![Successfull RCE](https://raw.githubusercontent.com/DC-Arsenal/Arsenal-Payloads/main/DLL-Hijacking-via-Proxy-DLL-Injection-into-a-Trusted-Executable-DVTA/screenshots/image_2026-12-21_213141679.png)
 
 ## References & Citations
 - **[PAPER]** Microsoft Security Advisory 2269637, Insecure Library Loading; itm4n's research on DLL hijacking in Windows environments 
