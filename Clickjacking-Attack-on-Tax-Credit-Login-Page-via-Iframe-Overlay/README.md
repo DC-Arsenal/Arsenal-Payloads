@@ -1,6 +1,6 @@
 # Clickjacking Attack on Tax Credit Login Page via Iframe Overlay
 
-**Affected Application:** Tax Credit Information Website (taxocredit.com) Current live instance
+**Affected Application:** Browser All
 **Severity:** High
 **Author:** @AdminGhost
 **License:** Educational Use Only

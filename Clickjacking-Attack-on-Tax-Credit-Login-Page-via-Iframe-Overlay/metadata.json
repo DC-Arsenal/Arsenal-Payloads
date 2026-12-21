@@ -1,7 +1,7 @@
 {
   "title": "Clickjacking Attack on Tax Credit Login Page via Iframe Overlay",
-  "app": "Tax Credit Information Website (taxocredit.com)",
-  "version": "Current live instance",
+  "app": "Browser",
+  "version": "All",
   "platform": [
     "Web"
   ],
@@ -130,7 +130,7 @@
     }
   ],
   "reviewedBy": "6abbf1c3ff5a4c584ad7d206",
-  "reviewedAt": "2026-12-21T14:49:57.687Z",
+  "reviewedAt": "2026-12-21T15:01:18.365Z",
   "status": "published",
   "dcApproved": false,
   "adminNote": "",
