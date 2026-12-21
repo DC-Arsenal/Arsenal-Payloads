@@ -1,0 +1,139 @@
+{
+  "title": "Clickjacking Attack on Tax Credit Login Page via Iframe Overlay",
+  "app": "Tax Credit Information Website (taxocredit.com)",
+  "version": "Current live instance",
+  "platform": [
+    "Web"
+  ],
+  "arch": [],
+  "vulnType": [
+    "Clickjacking",
+    "UI Redressing",
+    "Credential Harvesting"
+  ],
+  "attackVector": "Client-side iframe overlay on login page — hidden iframe + visually identical fake login form",
+  "chainStage": [
+    "Initial Access"
+  ],
+  "outcome": [
+    "Credential Theft",
+    "Data Exposure"
+  ],
+  "outcomeDetail": "Victim's login credentials (email and password) are harvested via the overlaid form, enabling unauthorized account access; risk compounds if the credentials are reused elsewhere.",
+  "severity": "High",
+  "executiveSummary": "A clickjacking vulnerability on a tax credit information site's login page lets an attacker embed the legitimate page in a hidden iframe, overlay a pixel-matched fake login form, and capture submitted credentials before seamlessly redirecting the victim to the real page — all without the target site sending X-Frame-Options or Content-Security-Policy headers to block framing.",
+  "description": "Root cause: the target does not send `X-Frame-Options` or `Content-Security-Policy: frame-ancestors` headers, so nothing stops the page from being embedded in an iframe and UI-redressed (OWASP A01:2021 - Broken Access Control). Clickjacking has been a known, widely exploited technique since 2008 and remains common on older or poorly maintained sites, including banking, e-commerce, and government portals. It is a staple of phishing and social-engineering campaigns, used to steal credentials, trigger unauthorized clicks, or trick users into enabling device features. Secondary vectors are social engineering (luring the victim to the malicious page) and credential harvesting via a backend that logs the overlaid form's POST data; no privilege escalation or persistence is needed since credentials are captured at the victim's own level, and evasion relies on seamless post-submission redirection plus matching fonts/colors/layout to avoid arousing suspicion. Exploitability is scored 9.0/10, attack complexity Low-to-Medium, likelihood High given how common missing anti-framing headers still are. Known usage includes phishing groups performing credential harvesting and targeted campaigns against financial institutions, increasingly paired with social engineering or multi-stage phishing kits.",
+  "prerequisites": [
+    "Target site must not send `X-Frame-Options` or `Content-Security-Policy: frame-ancestors` headers, allowing it to be embedded in an iframe",
+    "Attacker must host a malicious overlay page and lure the victim to it (e.g. phishing link, social media post, email)",
+    "Basic HTML/CSS/JS knowledge and the ability to run a Node.js/Express backend to receive and log submitted credentials"
+  ],
+  "disclosure": "public",
+  "cve": "",
+  "advisory": "",
+  "licence": "Educational Use Only",
+  "testEnvironment": "Attacker page: HTML/CSS/JS hosting a hidden iframe of the target login page with an absolutely-positioned fake login form overlaid on top. Backend: Node.js + Express server that logs captured credentials. Victim: browser with JavaScript enabled. Target: live login page with no anti-framing headers.",
+  "setupInstructions": "Start the Node.js/Express backend (`node server.js`) listening on `localhost:3000`, then serve the malicious HTML page from a local or remote host that itself sends no `X-Frame-Options` restriction.",
+  "steps": [
+    {
+      "num": "01",
+      "title": "Build the overlay page",
+      "action": "Create an HTML page that embeds the legitimate target login page in a hidden `<iframe>`, then overlay a visually identical fake login form on top using absolute positioning.",
+      "expected": "The fake form renders seamlessly over the real iframe, indistinguishable from the legitimate login page"
+    },
+    {
+      "num": "02",
+      "title": "Capture and exfiltrate credentials",
+      "action": "Capture the email/password entered into the overlay form and send them to the attacker's Node.js backend via `fetch()`, then redirect the victim to the real login page.",
+      "expected": "Credentials are logged on the attacker-controlled server console and the victim is redirected to the genuine login page with no visible disruption"
+    },
+    {
+      "num": "03",
+      "title": "Verify header-based defenses are absent",
+      "action": "Confirm the target's response carries no `X-Frame-Options` or `Content-Security-Policy: frame-ancestors` header, and check that browser updates or responsive layout changes don't silently break the overlay alignment.",
+      "expected": "The iframe loads normally and the overlay holds in place; if either header were present, the iframe would fail to render and the attack would be blocked"
+    }
+  ],
+  "successIndicator": "Captured credentials appear in the backend server console, and the victim is redirected seamlessly to the real login page with no visible error or tampering indicator.",
+  "knownFailureModes": "Fails if the target sends `X-Frame-Options` or `Content-Security-Policy: frame-ancestors` headers blocking iframe rendering, if the overlay is misaligned enough to look suspicious, if network/CORS restrictions block the POST to the attacker's server, or if the victim doesn't interact with the overlay or navigates away before submitting.",
+  "videoUrl": "",
+  "videoDescription": "",
+  "videoTimestamps": [],
+  "screenshots": [],
+  "files": [],
+  "resources": [
+    {
+      "type": "docs",
+      "label": "OWASP — Clickjacking",
+      "url": "https://owasp.org/www-community/attacks/Clickjacking",
+      "authors": "",
+      "venue": "",
+      "site": "",
+      "commitHash": "",
+      "directPoc": false,
+      "speaker": "",
+      "conference": "",
+      "slidesUrl": "",
+      "creditedUser": "",
+      "creditedExploit": "",
+      "version": "",
+      "specificUsage": "",
+      "howUsed": "",
+      "whatLearnt": "",
+      "relevance": "",
+      "name": "",
+      "content": ""
+    },
+    {
+      "type": "docs",
+      "label": "MDN — X-Frame-Options",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options",
+      "authors": "",
+      "venue": "",
+      "site": "",
+      "commitHash": "",
+      "directPoc": false,
+      "speaker": "",
+      "conference": "",
+      "slidesUrl": "",
+      "creditedUser": "",
+      "creditedExploit": "",
+      "version": "",
+      "specificUsage": "",
+      "howUsed": "",
+      "whatLearnt": "",
+      "relevance": "",
+      "name": "",
+      "content": ""
+    },
+    {
+      "type": "docs",
+      "label": "MDN — Content-Security-Policy",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy",
+      "authors": "",
+      "venue": "",
+      "site": "",
+      "commitHash": "",
+      "directPoc": false,
+      "speaker": "",
+      "conference": "",
+      "slidesUrl": "",
+      "creditedUser": "",
+      "creditedExploit": "",
+      "version": "",
+      "specificUsage": "",
+      "howUsed": "",
+      "whatLearnt": "",
+      "relevance": "",
+      "name": "",
+      "content": ""
+    }
+  ],
+  "reviewedBy": "6abbf1c3ff5a4c584ad7d206",
+  "reviewedAt": "2026-12-21T14:49:57.687Z",
+  "status": "published",
+  "dcApproved": false,
+  "adminNote": "",
+  "vendorNotes": "",
+  "authorUsername": "AdminGhost"
+}
