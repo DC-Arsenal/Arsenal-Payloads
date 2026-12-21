@@ -1,6 +1,6 @@
 # SQL Injection in Dockerized Node.js + EJS + MySQL Web Application
 
-**Affected Application:** Node.js (Express) + EJS + MySQL web application All builds lacking input sanitization
+**Affected Application:** Node.js (Express) + EJS + MySQL web application All
 **Severity:** High
 **Author:** @AdminGhost
 **License:** Educational Use Only
