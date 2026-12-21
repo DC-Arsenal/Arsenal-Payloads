@@ -1,6 +1,6 @@
 # Android Accessibility Service Abuse for Silent Device Admin Escalation and Uninstall Prevention
 
-**Affected Application:** Android Android 4.1 (API 16) through Android 12
+**Affected Application:** Android 4.1 (API 16) - 12
 **Severity:** Critical
 **Author:** @AdminGhost
 **License:** Educational Use Only
