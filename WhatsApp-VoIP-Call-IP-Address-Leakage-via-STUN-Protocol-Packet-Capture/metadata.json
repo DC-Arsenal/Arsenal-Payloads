@@ -9,14 +9,16 @@
   "arch": [],
   "vulnType": [
     "Information Disclosure",
-    "Network Traffic Analysis"
+    "Network Traffic Analysis",
+    "Broken Access Control"
   ],
-  "attackVector": "Network — passive STUN/UDP packet capture (Wireshark) of the attacker's own traffic during an active",
+  "attackVector": "Network (Unauth)",
   "chainStage": [
     "Initial Access"
   ],
   "outcome": [
-    "Data Exposure"
+    "Data Exposure",
+    "Data Exfiltration"
   ],
   "outcomeDetail": "An attacker who gets the target to answer (or place) a WhatsApp voice/video call learns the target's real public IP address and, via free IP-geolocation lookups, their approximate city/region, ISP, an",
   "severity": "Medium",
@@ -55,7 +57,7 @@
   ],
   "successIndicator": "STUN/UDP packets appear during the active call, a non-WhatsApp-server IP is visible in the Source/Destination columns, and a geolocation lookup on that IP resolves to a residential/mobile ISP with a city/region consistent with the target's known location.",
   "knownFailureModes": "Fails if WhatsApp routes the call through its relay (TURN) servers instead of P2P (only Meta/Facebook server IPs are visible), if the target is using a VPN (the captured IP belongs to the VPN exit node), if the target has enabled WhatsApp's 'Protect IP Address in Calls' setting (forces relay routing), or if the attacker uses WhatsApp Web instead of the Desktop app. Also fails or gives imprecise results if the target is behind Carrier-Grade NAT (CGNAT) or on a corporate network whose firewall blocks outbound STUN traffic, forcing relay routing automatically.",
-  "videoUrl": "https://drive.google.com/file/d/1-Z3mev-RQ6kbDKtQx4BXskoR-HvgxzEl/view?usp=drive_link",
+  "videoUrl": "https://youtu.be/WpFcF7k68BM",
   "videoDescription": "Screen recording demonstrating the full technique: Wireshark capture setup, applying the STUN display filter, initiating the WhatsApp call, and geolocating the extracted target IP.",
   "videoTimestamps": [],
   "screenshots": [],
@@ -173,7 +175,7 @@
     }
   ],
   "reviewedBy": "6abbf1c3ff5a4c584ad7d206",
-  "reviewedAt": "2026-12-22T05:13:11.559Z",
+  "reviewedAt": "2026-12-22T05:28:03.542Z",
   "status": "published",
   "dcApproved": false,
   "adminNote": "",

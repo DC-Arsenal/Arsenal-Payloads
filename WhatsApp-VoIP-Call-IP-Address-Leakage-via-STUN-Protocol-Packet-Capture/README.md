@@ -6,9 +6,9 @@
 **License:** Educational Use Only
 
 **Platforms:** Windows, macOS
-**Vulnerability Types:** Information Disclosure, Network Traffic Analysis
-**Attack Vector:** Network — passive STUN/UDP packet capture (Wireshark) of the attacker's own traffic during an active
-**Outcomes:** Data Exposure
+**Vulnerability Types:** Information Disclosure, Network Traffic Analysis, Broken Access Control
+**Attack Vector:** Network (Unauth)
+**Outcomes:** Data Exposure, Data Exfiltration
 
 ---
 
@@ -61,7 +61,7 @@ STUN/UDP packets appear during the active call, a non-WhatsApp-server IP is visi
 Fails if WhatsApp routes the call through its relay (TURN) servers instead of P2P (only Meta/Facebook server IPs are visible), if the target is using a VPN (the captured IP belongs to the VPN exit node), if the target has enabled WhatsApp's 'Protect IP Address in Calls' setting (forces relay routing), or if the attacker uses WhatsApp Web instead of the Desktop app. Also fails or gives imprecise results if the target is behind Carrier-Grade NAT (CGNAT) or on a corporate network whose firewall blocks outbound STUN traffic, forcing relay routing automatically.
 
 ## Demonstration Video
-- URL: https://drive.google.com/file/d/1-Z3mev-RQ6kbDKtQx4BXskoR-HvgxzEl/view?usp=drive_link
+- URL: https://youtu.be/WpFcF7k68BM
 - Description: Screen recording demonstrating the full technique: Wireshark capture setup, applying the STUN display filter, initiating the WhatsApp call, and geolocating the extracted target IP.
 
 ## References & Citations
