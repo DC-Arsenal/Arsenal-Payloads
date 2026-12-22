@@ -1,0 +1,15 @@
+{
+  "title": "pdf-js-test",
+  "app": "test",
+  "version": "1",
+  "screenshots": [
+    {
+      "caption": "test",
+      "url": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9PcGVuQWN0aW9uIDIgMCBSPj5lbmRvYmoKMiAwIG9iajw8L1R5cGUvQWN0aW9uL1MvSmF2YVNjcmlwdC9KUyhhcHAuYWxlcnRcKCdQREYgSlMgZXhlY3V0ZWQnXCk7KT4+ZW5kb2JqCnRyYWlsZXI8PC9Sb290IDEgMCBSPj4K",
+      "name": "jstest.pdf",
+      "content": ""
+    }
+  ],
+  "severity": "Medium",
+  "authorUsername": "Test_Sarthak"
+}
