@@ -15,12 +15,14 @@
     "Phishing",
     "Information Disclosure"
   ],
-  "attackVector": "Client-side — victim opens an attacker-hosted phishing link (tunneled via Ngrok/Cloudflared) that si",
+  "attackVector": "Network (Auth)",
   "chainStage": [
     "Initial Access"
   ],
   "outcome": [
-    "Data Exposure"
+    "Data Exposure",
+    "Data Exfiltration",
+    "Credential Capture"
   ],
   "outcomeDetail": "The victim's public IP, OS/browser/device fingerprint are captured the moment the link is opened; if the victim also grants the resulting browser permission prompt, precise GPS geolocation, a silently",
   "severity": "Medium",
@@ -59,7 +61,7 @@
   ],
   "successIndicator": "The attacker's web panel displays the victim's IP address, OS, browser version, CPU architecture, screen resolution, timezone, and language in real time, and the Ngrok terminal confirms successful `POST /receiver.php` (and template-specific handler) requests with HTTP 200 OK responses.",
   "knownFailureModes": "Fails, or is more easily caught, if the victim inspects the URL and notices an unusual Ngrok domain, denies the camera/microphone/location permission prompt, uses tracking-script-blocking browser extensions (uBlock Origin, Privacy Badger), or never opens the link at all; geolocation/camera/microphone data specifically requires the victim to actively grant that permission.",
-  "videoUrl": "",
+  "videoUrl": "https://youtu.be/09bZmzHFbHg",
   "videoDescription": "",
   "videoTimestamps": [],
   "screenshots": [],
@@ -133,7 +135,7 @@
     }
   ],
   "reviewedBy": "6abbf1c3ff5a4c584ad7d206",
-  "reviewedAt": "2026-12-22T05:15:16.385Z",
+  "reviewedAt": "2026-12-22T05:32:45.601Z",
   "status": "published",
   "dcApproved": false,
   "adminNote": "",

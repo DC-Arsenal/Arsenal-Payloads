@@ -7,8 +7,8 @@
 
 **Platforms:** Linux, Android, Windows, macOS, Web
 **Vulnerability Types:** Social Engineering, Phishing, Information Disclosure
-**Attack Vector:** Client-side — victim opens an attacker-hosted phishing link (tunneled via Ngrok/Cloudflared) that si
-**Outcomes:** Data Exposure
+**Attack Vector:** Network (Auth)
+**Outcomes:** Data Exposure, Data Exfiltration, Credential Capture
 
 ---
 
@@ -59,6 +59,9 @@ The attacker's web panel displays the victim's IP address, OS, browser version, 
 
 ## Known Failure Modes
 Fails, or is more easily caught, if the victim inspects the URL and notices an unusual Ngrok domain, denies the camera/microphone/location permission prompt, uses tracking-script-blocking browser extensions (uBlock Origin, Privacy Badger), or never opens the link at all; geolocation/camera/microphone data specifically requires the victim to actively grant that permission.
+
+## Demonstration Video
+- URL: https://youtu.be/09bZmzHFbHg
 
 ## References & Citations
 - **[DOCS]** Storm-Breaker (GitHub, ultrasecurity) (https://github.com/ultrasecurity/Storm-Breaker)
