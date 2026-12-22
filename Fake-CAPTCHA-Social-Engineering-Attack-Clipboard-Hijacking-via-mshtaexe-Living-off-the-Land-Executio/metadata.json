@@ -12,13 +12,15 @@
     "Living off the Land Binary (LOLBin) Abuse",
     "Clipboard Hijacking"
   ],
-  "attackVector": "Client-side — a fake reCAPTCHA web page uses JavaScript to silently overwrite the victim's clipboard",
+  "attackVector": "Network (Unauth)",
   "chainStage": [
     "Initial Access"
   ],
   "outcome": [
     "Remote Code Execution",
-    "Data Exposure"
+    "Data Exposure",
+    "Credential Capture",
+    "Data Exfiltration"
   ],
   "outcomeDetail": "Clicking through the fake CAPTCHA and pasting the clipboard payload into the Run dialog gives the attacker a fully interactive command-line shell on the victim's workstation, inheriting the privileges",
   "severity": "High",
@@ -57,7 +59,7 @@
   ],
   "successIndicator": "The netcat listener on port 6666 receives an interactive command-line session originating from the target workstation, preceded by successful HTTP 200 GET log entries on both the port 8000 (HTA) and port 8080 (PowerShell stager) staging servers.",
   "knownFailureModes": "Fails if the victim copies other text before opening the Run dialog (overwriting the staged clipboard payload), if the staging servers are launched from the wrong local directory (causing HTTP 404s), or if endpoint protection/application control (AppLocker/WDAC) blocks or terminates mshta.exe execution. A missing space in the generated command string (between 'mshta' and the URL) can also cause a protocol-handler parsing failure, requiring a fix to the page's JavaScript and a reload in a fresh browser context.",
-  "videoUrl": "",
+  "videoUrl": "https://youtu.be/ujcbnnwLko0",
   "videoDescription": "",
   "videoTimestamps": [],
   "screenshots": [],
@@ -175,7 +177,7 @@
     }
   ],
   "reviewedBy": "6abbf1c3ff5a4c584ad7d206",
-  "reviewedAt": "2026-12-22T05:16:00.503Z",
+  "reviewedAt": "2026-12-22T05:36:07.492Z",
   "status": "published",
   "dcApproved": false,
   "adminNote": "",

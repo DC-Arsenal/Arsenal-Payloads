@@ -7,8 +7,8 @@
 
 **Platforms:** Windows, Web
 **Vulnerability Types:** Social Engineering, Living off the Land Binary (LOLBin) Abuse, Clipboard Hijacking
-**Attack Vector:** Client-side — a fake reCAPTCHA web page uses JavaScript to silently overwrite the victim's clipboard
-**Outcomes:** Remote Code Execution, Data Exposure
+**Attack Vector:** Network (Unauth)
+**Outcomes:** Remote Code Execution, Data Exposure, Credential Capture, Data Exfiltration
 
 ---
 
@@ -59,6 +59,9 @@ The netcat listener on port 6666 receives an interactive command-line session or
 
 ## Known Failure Modes
 Fails if the victim copies other text before opening the Run dialog (overwriting the staged clipboard payload), if the staging servers are launched from the wrong local directory (causing HTTP 404s), or if endpoint protection/application control (AppLocker/WDAC) blocks or terminates mshta.exe execution. A missing space in the generated command string (between 'mshta' and the URL) can also cause a protocol-handler parsing failure, requiring a fix to the page's JavaScript and a reload in a fresh browser context.
+
+## Demonstration Video
+- URL: https://youtu.be/ujcbnnwLko0
 
 ## References & Citations
 - **[DOCS]** recaptcha-phish PoC (GitHub, JohnHammond) (https://github.com/JohnHammond/recaptcha-phish)
