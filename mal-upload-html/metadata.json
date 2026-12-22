@@ -1,0 +1,15 @@
+{
+  "title": "mal-upload-html",
+  "app": "test",
+  "version": "1",
+  "screenshots": [
+    {
+      "caption": "test",
+      "url": "data:image/png;base64,PHNjcmlwdD5hbGVydCgxKTwvc2NyaXB0Pgo=",
+      "name": "shell.png",
+      "content": ""
+    }
+  ],
+  "severity": "Medium",
+  "authorUsername": "Test_Sarthak"
+}
