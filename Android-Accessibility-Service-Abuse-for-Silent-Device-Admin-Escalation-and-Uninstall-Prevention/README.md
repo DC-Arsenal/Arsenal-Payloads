@@ -64,7 +64,7 @@ All three stages verify independently: (1) the app is listed and active under Ac
 Fails if the user denies the Accessibility permission at the initial prompt; if the device runs Android 13+ with Restricted Settings blocking Accessibility grants for sideloaded APKs (bypassable only via ADB install with `--bypass-low-target-sdk-block` on a rooted lab device); or if Google Play Protect flags and removes the app before Device Admin activation completes. Also fails to intercept deactivation if the Accessibility service isn't running at the time of the attempt, or if its event filter is too narrow (missing `TYPE_WINDOW_STATE_CHANGED`) or its UI-element matching logic hasn't been updated for the target OS version's resource IDs/labels.
 
 ## Demonstration Video
-- URL: https://drive.google.com/file/d/1zDvPjucoJZfASfHl2qvSqfxKFHlfyl12/view?usp=sharing
+- URL: https://youtube.com/shorts/97iXDxspV14
 - Description: App Exploit demo — proof-of-concept recording of the Accessibility-to-Device-Admin escalation and uninstall-prevention chain, including a deactivation attempt being automatically dismissed in real time.
 
 ## References & Citations
