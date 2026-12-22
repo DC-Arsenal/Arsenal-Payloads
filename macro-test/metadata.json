@@ -1,0 +1,15 @@
+{
+  "title": "macro-test",
+  "app": "test",
+  "version": "1",
+  "screenshots": [
+    {
+      "caption": "test",
+      "url": "data:text/plain;base64,U3ViIEF1dG9PcGVuKCkKICAgIE1zZ0JveCAiTWFjcm8gZXhlY3V0ZWQgLSBQb0MgZm9yIFNlY3Rpb24gNS4xNSIKRW5kIFN1YgpTdWIgRG9jdW1lbnRfT3BlbigpCiAgICBBdXRvT3BlbgpFbmQgU3ViCg==",
+      "name": "macro.vba",
+      "content": ""
+    }
+  ],
+  "severity": "Medium",
+  "authorUsername": "Test_Sarthak"
+}
