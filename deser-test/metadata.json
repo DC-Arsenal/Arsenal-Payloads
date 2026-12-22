@@ -1,0 +1,15 @@
+{
+  "title": "deser-test",
+  "app": "test",
+  "version": "1",
+  "screenshots": [
+    {
+      "caption": "test",
+      "url": "data:application/octet-stream;base64,",
+      "name": "deser.bin",
+      "content": ""
+    }
+  ],
+  "severity": "Medium",
+  "authorUsername": "Test_Sarthak"
+}
