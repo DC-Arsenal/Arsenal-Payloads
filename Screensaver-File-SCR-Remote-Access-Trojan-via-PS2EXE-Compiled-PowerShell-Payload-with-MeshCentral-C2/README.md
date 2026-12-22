@@ -6,9 +6,10 @@
 **License:** Educational Use Only
 
 **Platforms:** Windows
-**Vulnerability Types:** Social Engineering, Trojan Delivery, Remote Access / C2
-**Attack Vector:** Local/Client-side — a PS2EXE-compiled PowerShell payload renamed with a .SCR (screensaver) extension
-**Outcomes:** Remote Code Execution, Privilege Escalation, Data Exposure
+**Architectures:** x86-64
+**Vulnerability Types:** Social Engineering, Trojan Delivery, Remote Access / C2, Command Injection, RCE
+**Attack Vector:** Local
+**Outcomes:** Remote Code Execution, Privilege Escalation, Data Exposure, RCE
 
 ---
 
@@ -59,6 +60,22 @@ The victim device appears online in the attacker's MeshCentral portal shortly af
 
 ## Known Failure Modes
 Fails if the victim declines the UAC elevation prompt, if endpoint protection blocks unsigned or PS2EXE-compiled binaries, if network egress controls block the agent download URL or C2 connection, or if the MeshCentral server is unreachable or misconfigured. AppLocker/WDAC policies blocking .SCR execution from user-writable directories, or removal of local administrator rights from standard users, also prevent successful installation even if the victim runs the file and approves UAC.
+
+## Demonstration Video
+- URL: https://youtu.be/IHw_K61Svdc
+
+## Screenshot Evidence
+### image_2026-12-22_111709268
+![image_2026-12-22_111709268](./screenshots/image_2026-12-22_111709268.png)
+
+### image_2026-12-22_111749148
+![image_2026-12-22_111749148](./screenshots/image_2026-12-22_111749148.png)
+
+### image_2026-12-22_111828565
+![image_2026-12-22_111828565](./screenshots/image_2026-12-22_111828565.png)
+
+### image_2026-12-22_111902711
+![image_2026-12-22_111902711](./screenshots/image_2026-12-22_111902711.png)
 
 ## References & Citations
 - **[DOCS]** CISA Advisory AA23-025A — Protecting Against Malicious Use of RMM Software (https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a)
