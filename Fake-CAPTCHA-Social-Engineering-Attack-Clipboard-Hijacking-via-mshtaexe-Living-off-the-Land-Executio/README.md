@@ -63,6 +63,10 @@ Fails if the victim copies other text before opening the Run dialog (overwriting
 ## Demonstration Video
 - URL: https://youtu.be/ujcbnnwLko0
 
+## Screenshot Evidence
+### image_2026-12-22_114135040
+![image_2026-12-22_114135040](./screenshots/image_2026-12-22_114135040.png)
+
 ## References & Citations
 - **[DOCS]** recaptcha-phish PoC (GitHub, JohnHammond) (https://github.com/JohnHammond/recaptcha-phish)
 - **[DOCS]** Original writeup — 'Hacking Windows with Fake CAPTCHAs' (https://inventyourshit.com/hacking-windows-with-fake-captchas/)
