@@ -1,0 +1,15 @@
+{
+  "title": "polyglot-test",
+  "app": "test",
+  "version": "1",
+  "screenshots": [
+    {
+      "caption": "test",
+      "url": "data:image/gif;base64,R0lGODlhPHNjcmlwdD5hbGVydChkb2N1bWVudC5kb21haW4pPC9zY3JpcHQ+",
+      "name": "polyglot.gif",
+      "content": ""
+    }
+  ],
+  "severity": "Medium",
+  "authorUsername": "Test_Sarthak"
+}
