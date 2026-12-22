@@ -64,6 +64,13 @@ Fails if WhatsApp routes the call through its relay (TURN) servers instead of P2
 - URL: https://youtu.be/WpFcF7k68BM
 - Description: Screen recording demonstrating the full technique: Wireshark capture setup, applying the STUN display filter, initiating the WhatsApp call, and geolocating the extracted target IP.
 
+## Screenshot Evidence
+### image_2026-12-22_115717168
+![image_2026-12-22_115717168](./screenshots/image_2026-12-22_115717168.png)
+
+### image_2026-12-22_115738109
+![image_2026-12-22_115738109](./screenshots/image_2026-12-22_115738109.png)
+
 ## References & Citations
 - **[DOCS]** Original research — 'How to Find WhatsApp Call IP in 1 Minute' (Medium) (https://x-it.medium.com/how-to-find-whatsapp-call-ip-in-1-minute-2163a73372e3)
 - **[DOCS]** WhatsApp Security Advisories (https://www.whatsapp.com/security/advisories)
