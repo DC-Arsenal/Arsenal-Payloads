@@ -6,9 +6,9 @@
 **License:** Educational Use Only
 
 **Platforms:** Web, Windows, Linux
-**Vulnerability Types:** Unrestricted Upload of File with Dangerous Type (C, Security Misconfiguration (OWASP A05:2021), Broken Access Control (OWASP A01:2021), Injection (OWASP A03:2021)
+**Vulnerability Types:** Unrestricted Upload of File with Dangerous Type (C, Security Misconfiguration (OWASP A05:2021), Broken Access Control (OWASP A01:2021), Injection (OWASP A03:2021), RCE
 **Attack Vector:** Server-side — exploitation occurs via a vulnerable file upload endpoint on a PHP web application, co
-**Outcomes:** Remote Code Execution, Data Exposure, Service Disruption
+**Outcomes:** Remote Code Execution, Data Exposure, Service Disruption, RCE
 
 ---
 

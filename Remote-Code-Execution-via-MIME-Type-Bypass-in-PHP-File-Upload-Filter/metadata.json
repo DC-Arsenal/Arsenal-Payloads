@@ -12,7 +12,8 @@
     "Unrestricted Upload of File with Dangerous Type (C",
     "Security Misconfiguration (OWASP A05:2021)",
     "Broken Access Control (OWASP A01:2021)",
-    "Injection (OWASP A03:2021)"
+    "Injection (OWASP A03:2021)",
+    "RCE"
   ],
   "attackVector": "Server-side — exploitation occurs via a vulnerable file upload endpoint on a PHP web application, co",
   "chainStage": [
@@ -21,7 +22,8 @@
   "outcome": [
     "Remote Code Execution",
     "Data Exposure",
-    "Service Disruption"
+    "Service Disruption",
+    "RCE"
   ],
   "outcomeDetail": "Full remote code execution is achieved with the privileges of the web server user (www-data or apache), enabling file manipulation, command execution, and pivoting. This exposes sensitive configuratio",
   "severity": "Critical",
@@ -222,7 +224,7 @@
     }
   ],
   "reviewedBy": "6abbf1c3ff5a4c584ad7d206",
-  "reviewedAt": "2026-12-23T06:04:18.818Z",
+  "reviewedAt": "2026-12-23T06:11:30.968Z",
   "status": "published",
   "dcApproved": false,
   "adminNote": "",
